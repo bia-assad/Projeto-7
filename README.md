@@ -6,18 +6,19 @@
 
 Principais resultados obtidos:
 
-Identificação das empresas de táxi com maior número de corridas.
-Determinação dos bairros mais populares como destino.
-Visualização gráfica das principais tendências de mercado.
-Análise do impacto das condições meteorológicas nas viagens.
-Validação estatística da hipótese relacionada à duração das corridas em dias chuvosos.
-3. Ferramentas Utilizadas
-Linguagens: SQL, Python
-Bibliotecas Python: Pandas, NumPy, Matplotlib, Seaborn, SciPy
-Banco de Dados: PostgreSQL (ambiente Practicum/TripleTen)
-Ambiente de Desenvolvimento: Jupyter Notebook
+-Identificação das empresas de táxi com maior número de corridas.
+-Determinação dos bairros mais populares como destino.
+-Visualização gráfica das principais tendências de mercado.
+-Análise do impacto das condições meteorológicas nas viagens.
+-Validação estatística da hipótese relacionada à duração das corridas em dias chuvosos.
 
-4. O que Aprendi (Habilidades e Competências Adquiridas)
+3. Ferramentas Utilizadas
+-Linguagens: SQL, Python
+-Bibliotecas Python: Pandas, NumPy, Matplotlib, Seaborn, SciPy
+-Banco de Dados: PostgreSQL (ambiente Practicum/TripleTen)
+-Ambiente de Desenvolvimento: Jupyter Notebook
+
+5. O que Aprendi (Habilidades e Competências Adquiridas)
 
 Durante o desenvolvimento deste projeto foram desenvolvidas as seguintes competências:
 
